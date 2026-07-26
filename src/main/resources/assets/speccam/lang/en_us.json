@@ -1,0 +1,15 @@
+{
+  "speccam.command.help": "SpecCam commands: /speccam <player>, stop, next, previous, list, status.",
+  "speccam.command.started": "SpecCam: now observing %s.",
+  "speccam.command.switched": "SpecCam: camera switched to %s.",
+  "speccam.command.stopped": "SpecCam: observation disabled.",
+  "speccam.command.already_stopped": "SpecCam is already disabled.",
+  "speccam.command.player_not_found": "SpecCam: player %s was not found among loaded players.",
+  "speccam.command.cannot_observe_self": "SpecCam: you cannot observe your own player.",
+  "speccam.command.no_players": "SpecCam: no loaded players are available.",
+  "speccam.command.list": "SpecCam: loaded players: %s.",
+  "speccam.command.status.active": "SpecCam: observing %s.",
+  "speccam.command.status.inactive": "SpecCam: disabled.",
+  "speccam.command.target_lost": "SpecCam: %s is no longer loaded."
+}
+

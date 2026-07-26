@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "speccam",
+  "version": "${version}",
+  "name": "SpecCam",
+  "description": "Attach the client camera to another loaded player.",
+  "authors": [
+    "Chychyndr"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.chychyndr.speccam.SpecCamClient"
+    ]
+  },
+  "mixins": [
+    "speccam.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
